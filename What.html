@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warner Bros - من هي؟</title>
+    <style>
+        body {
+            background-color: #1C1C2D; /* كحلي */
+            margin: 0;
+            font-family: Calibri, sans-serif;
+            color: #F8F8F2;
+            overflow-x: hidden;
+        }
+
+        /* النقاط الذهبية في الخلفية */
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            background: gold;
+            opacity: 0.7;
+            animation: float 6s linear infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(0); }
+            100% { transform: translateY(-1000px); }
+        }
+
+        /* شريط الروابط */
+        nav {
+            display: flex;
+            flex-direction: row-reverse; /* ترتيب الروابط من اليمين إلى اليسار */
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            padding: 20px;
+            background-color: #111122;
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+            border-radius: 10px;
+            margin: 10px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #F8F8F2;
+            background-color: #33334d;
+            padding: 10px 20px;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: 0.3s;
+            box-shadow: 0 0 5px rgba(255, 215, 0, 0.4);
+        }
+        nav a:hover {
+            background-color: gold;
+            color: #1C1C2D;
+            transform: scale(1.05);
+            box-shadow: 0 0 15px gold;
+        }
+
+        h1 {
+            text-align: center;
+            color: gold;
+            margin-top: 20px;
+            text-shadow: 1px 1px 5px #000;
+        }
+
+        img {
+            display: block;
+            margin: 30px auto;
+            width: 400px;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+        img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 30px gold;
+        }
+
+        p {
+            width: 75%;
+            margin: 20px auto 40px auto;
+            text-align: center;
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        footer {
+            margin-top: 40px;
+            text-align: center;
+            font-size: 14px;
+            color: #aaa;
+            padding: 10px;
+            background-color: #111122;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- تأثير النقاط الذهبية -->
+    <script>
+        for(let i=0;i<30;i++){
+            let p = document.createElement('div');
+            p.className = 'particle';
+            p.style.width = p.style.height = Math.random()*5 + 3 + 'px';
+            p.style.left = Math.random()*100 + '%';
+            p.style.bottom = Math.random()*10 + 'px';
+            p.style.animationDuration = Math.random()*5 + 5 + 's';
+            document.body.appendChild(p);
+        }
+    </script>
+
+    <!-- شريط الروابط -->
+    <nav>
+        <a href="index.html">الصفحه الرئيسية</a>
+        <a href="what.html">من هي؟</a>
+        <a href="history.html">تاريخها</a>
+        <a href="films.html">أشهر الأفلام</a>
+        <a href="characters.html">شخصيات لا تنسى</a>
+        <a href="universe.html">عالم دي سي</a>
+        <a href="Dhabi.html">وارنر براذر ابو ظبي</a>
+        <a href="Successes.html">الجوائز و النجاحات</a>
+        <a href="Children.html">حلقات تلفزيونيه تابعه لها</a>
+    </nav>
+
+    <!-- العنوان -->
+    <h1>من هي وارنر براذرز؟</h1>
+
+    <!-- الصورة -->
+    <img src="Warner_Bros._logo_2023.svg" alt="شعار وارنر براذرز">
+
+    <!-- الفقرة -->
+    <p>
+        وارنر براذرز (Warner Bros) هي واحدة من أكبر وأشهر شركات الإنتاج السينمائي والتلفزيوني في العالم.<br>
+        تأسست عام 1923 في الولايات المتحدة الأمريكية على يد الأخوة وارنر (هاري، ألبرت، سام وجاك وارنر).<br>
+        وسرعان ما أصبحت قوة كبرى في صناعة الترفيه. تشتهر الشركة بإنتاج أفلام ضخمة مثل سلسلة "هاري بوتر"، "باتمان"، و"ذا ماتريكس"،<br>
+        بالإضافة إلى عدد من أشهر المسلسلات والرسوم المتحركة مثل "لووني تونز". وتضم تحت مظلتها العديد من الاستوديوهات والعلامات التجارية الأخرى،<br>
+        مما يجعلها ركيزة أساسية في عالم الإعلام والترفيه العالمي.
+    </p>
+
+    <!-- الفوتر -->
+    <footer>
+        حقوق الموقع محفوظة للطالبة هبه الطاعونية &copy;
+    </footer>
+
+</body>
+</html>
+

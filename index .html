@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>warner bros company</title>
+  <style>
+    body {
+      background-color: #1C1C2D; /* كحلي */
+      font-family: Calibri, sans-serif;
+      color: #F8F8F2;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    h1 {
+      color: gold;
+      margin-top: 30px;
+      text-shadow: 1px 1px 5px #000;
+    }
+
+    marquee {
+      color: #b9b638;
+      font-family: Calibri, sans-serif;
+    }
+
+    /* قائمة الروابط */
+    .nav-container {
+      display: inline-block;
+      padding: 15px 20px;
+      margin: 20px auto;
+      background: rgba(255, 215, 0, 0.05);
+      border-radius: 12px;
+      box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+    }
+    nav {
+      display: flex;
+      flex-direction: row-reverse; /* ترتيب الروابط من اليمين إلى اليسار */
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    nav a {
+      text-decoration: none;
+      color: #F8F8F2;
+      background-color: #33334d;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 0 5px rgba(255, 215, 0, 0.4);
+    }
+    nav a:hover {
+      background-color: gold;
+      color: #1C1C2D;
+      transform: scale(1.05);
+      box-shadow: 0 0 15px gold;
+    }
+
+    /* الصورة الرئيسية */
+    .main-image {
+      display: block;
+      margin: 30px auto;
+      max-width: 600px;
+      width: 90%;
+      height: auto;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+    .main-image:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px rgba(255, 215, 0, 0.8);
+    }
+
+    /* الفقرة الإضافية */
+    .intro {
+      width: 70%;
+      margin: 20px auto 40px auto;
+      text-align: center;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    /* الفوتر */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: rgba(255, 215, 0, 0.05);
+      border-radius: 10px;
+      color: #F8E08C;
+      font-size: 14px;
+      margin-top: 30px;
+      box-shadow: 0 0 20px rgba(255, 215, 0, 0.2);
+    }
+
+    /* النقاط الذهبية في الخلفية */
+    .particle {
+      position: absolute;
+      border-radius: 50%;
+      background: gold;
+      opacity: 0.7;
+      animation: float linear infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-1000px); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- تأثير النقاط الذهبية -->
+  <script>
+    for(let i=0;i<50;i++){
+      let p = document.createElement('div');
+      p.className = 'particle';
+      p.style.width = p.style.height = Math.random()*5 + 3 + 'px';
+      p.style.left = Math.random()*100 + '%';
+      p.style.bottom = Math.random()*10 + 'px';
+      p.style.animationDuration = Math.random()*6 + 4 + 's';
+      document.body.appendChild(p);
+    }
+  </script>
+
+  <!-- العنوان الرئيسي -->
+  <h1>warner bros: قصة نجاح سينمائية تجاوزت حدود الشاشة</h1>
+
+  <!-- شريط الترحيب -->
+  <h2>
+    <marquee direction="right">مرحبا بك في منصتكم الشاملة لاكتشاف عالم وارنر براذرز. إحدى أعرق شركات الإنتاج السينمائية والتلفزيونية في العالم.</marquee>
+  </h2>
+
+  <!-- شريط الروابط مع الظل -->
+  <div class="nav-container">
+    <nav>
+      <a href="index.html">الصفحه الرئيسية</a>
+      <a href="what.html">من هي؟</a>
+      <a href="history.html">تاريخها</a>
+      <a href="films.html">أشهر الأفلام</a>
+      <a href="characters.html">شخصيات لا تنسى</a>
+      <a href="universe.html">عالم دي سي</a>
+      <a href="Dhabi.html">وارنر براذر ابو ظبي</a>
+      <a href="Successes.html">الجوائز و النجاحات</a>
+      <a href="Children.html">حلقات تلفزيونيه تابعه لها</a>
+    </nav>
+  </div>
+
+  <!-- الصورة الرئيسية -->
+  <img class="main-image" src="1.jpg" alt="Warner Bros Logo">
+
+  <!-- الفقرة الإضافية -->
+  <div class="intro">
+    تخيل عالمًا مليئًا بالسحر والإثارة، حيث الأبطال الخارقون والمغامرات السينمائية تأخذك إلى عوالم لم ترها من قبل، هذا هو عالم وارنر براذرز!<br>
+    تأسست الشركة الأمريكية العملاقة في عام 1923، ومنذ ذلك الحين أصبحت رمزًا للسينما والتلفزيون حول العالم.<br>
+    قدمت وارنر براذرز أفلامًا ومسلسلات خالدة، من قصص الأبطال الخارقين إلى الرسوم المتحركة المرحة.<br>
+    جعلت ملايين الناس يعيشون لحظات لا تُنسى على الشاشة.<br>
+    باختصار، وارنر براذرز ليست مجرد شركة، بل هي مصنع الأحلام السينمائية!<br>
+    انضم إلينا في هذه الرحلة المذهلة عبر تاريخ السينما والترفيه.
+  </div>
+
+  <!-- الفوتر مع الظل -->
+  <footer>
+    حقوق الموقع محفوظة للطالبة هبه الطاعونية &copy;
+  </footer>
+
+</body>
+</html>
+
+
+
+
+

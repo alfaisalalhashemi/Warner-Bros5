@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>تاريخ وارنر براذرز</title>
+  <style>
+    body {
+      background-color: #1C1C2D;
+      margin: 0;
+      padding: 0;
+      font-family: Calibri, 'Segoe UI', sans-serif;
+      color: #F8F8F2;
+      direction: rtl; /* تم تصحيح الاتجاه */
+      text-align: right;
+      line-height: 1.8;
+      overflow-x: hidden;
+    }
+
+    /* النقاط الذهبية في الخلفية */
+    .particle {
+      position: absolute;
+      border-radius: 50%;
+      background: gold;
+      opacity: 0.7;
+      animation: float 6s linear infinite;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-1000px); }
+    }
+
+    /* شريط الروابط */
+    nav {
+      display: flex;
+      flex-direction: row-reverse; 
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      padding: 20px;
+      background-color: #111122;
+      box-shadow: 0 0 15px rgba(255, 215, 0, 0.3);
+      border-radius: 10px;
+      margin: 10px;
+    }
+    nav a {
+      text-decoration: none;
+      color: #F8F8F2;
+      background-color: #33334d;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 0 5px rgba(255, 215, 0, 0.4);
+    }
+    nav a:hover {
+      background-color: gold;
+      color: #1C1C2D;
+      transform: scale(1.05);
+      box-shadow: 0 0 15px gold;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+      text-align: right;
+    }
+
+    h2 {
+      color: goldenrod;
+      font-size: 2rem;
+      margin-bottom: 1.2rem;
+      font-weight: bold;
+      text-shadow: 1px 1px 5px #000;
+      text-align: center;
+    }
+
+    h3 {
+      color: gold;
+      font-family: calibri;
+      text-shadow: 1px 1px 3px #000;
+      text-align: center;
+    }
+
+    ol {
+      padding: 0;
+      list-style-position: inside;
+      text-align: right;
+    }
+
+    li {
+      margin-bottom: 1rem;
+      display: block;
+    }
+
+    img {
+      display: block;
+      margin: 20px auto;
+      max-width: 100%;
+      height: auto;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+    }
+    img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px gold;
+    }
+
+    p {
+      text-align: right;
+      font-size: 18px;
+      line-height: 1.8;
+      margin-top: 20px;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      font-size: 14px;
+      color: #F8E08C;
+      padding: 10px;
+      background-color: #111122;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(255, 215, 0, 0.2);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- تأثير النقاط الذهبية -->
+  <script>
+    for(let i=0;i<30;i++){
+      let p = document.createElement('div');
+      p.className = 'particle';
+      p.style.width = p.style.height = Math.random()*5 + 3 + 'px';
+      p.style.left = Math.random()*100 + '%';
+      p.style.bottom = Math.random()*10 + 'px';
+      p.style.animationDuration = Math.random()*5 + 5 + 's';
+      document.body.appendChild(p);
+    }
+  </script>
+
+  <!-- روابط التنقل -->
+  <nav>
+    <a href="Children.html">حلقات تلفزيونيه تابعه لها</a>
+    <a href="Successes.html">الجوائز و النجاحات</a>
+    <a href="Dhabi.html">وارنر براذر ابو ظبي</a>
+    <a href="universe.html">عالم دي سي</a>
+    <a href="characters.html">شخصيات لا تنسى</a>
+    <a href="films.html">أشهر الأفلام</a>
+    <a href="history.html">تاريخها</a>
+    <a href="what.html">من هي؟</a>
+    <a href="index.html">الصفحه الرئيسية</a>
+  </nav>
+
+  <div class="container">
+    <h2>تاريخ وارنر براذرز: البدايات والتحوّل</h2>
+
+    <img src="warnerbros-1.jpg" alt="شعار وارنر براذرز" />
+
+    <h3>مؤسِّسو الشركة</h3>
+
+    <ol style="text-align: center;">
+      <li><strong>التأسيس (1923):</strong> أسسه إخوة وارنر (هاري، ألبرت، سام، جاك) كبداية في توزيع الأفلام ثم إنتاجها.</li>
+      <li><strong>أول فيلم ناطق (1927):</strong> <em>The Jazz Singer</em>، نقطة تحول في السينما.</li>
+      <li><strong>العصر الذهبي (1930s–1940s):</strong> توسّعوا في الأفلام والرسوم المتحركة؛ انطلقت سلاسل شهيرة مثل <em>Looney Tunes</em>.</li>
+      <li><strong>التكيف مع التلفزيون (1950s–60s):</strong> إنتاج مسلسلات وبرامج تلفزيونية.</li>
+      <li><strong>سلسلة اندماجات واستحواذات (1967–2000):</strong> تغييرات ملكية هيكل الشركة.</li>
+      <li><strong>التحول إلى إمبراطورية إعلامية:</strong> ستوديوهات، شبكات تلفزيون، حقوق شخصيات (DC، Looney Tunes)، وHBO.</li>
+      <li><strong>المرحلة الحديثة (القرن الـ21):</strong> اندماج WarnerMedia مع Discovery لتشكيل Warner Bros. Discovery.</li>
+      <li><strong>الإنجازات البارزة:</strong> عشرات الجوائز، أفلام ناجحة عالميًا، تأثير على ثقافة البوب.</li>
+      <li><strong>الأثر الثقافي:</strong> جعل وارنر براذرز رمزًا للسينما والإعلام في العالم.</li>
+    </ol>
+
+    <p style="text-align: center; font-size: 18px; margin-top: 20px;">
+        <strong>لماذا هي مهمة؟</strong> لأنها سبّاقة في تقنية السينما، مصدّر لشخصيات وثقافة بوب أيقونية،
+        ولاعبة أساسية في صناعة الإعلام والترفيه.
+    </p>
+  </div>
+
+  <footer>
+    <div style="background-color: #33334d; padding: 8px; border-radius: 5px; display: inline-block;">
+      حقوق الموقع محفوظة للطالبة هبه الطاعونية &copy;
+    </div>
+  </footer>
+
+</body>
+</html>
+
